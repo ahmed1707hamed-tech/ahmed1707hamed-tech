@@ -1,11 +1,13 @@
 <h1 align="center"> I'M_AHMED HAMED!😎</h1>
 <h2 align="center">
-Cloud & DevOps Engineer | AWS | Docker | Kubernetes | CI/CD
+IT Engineer | Junior DevOps Engineer | AWS | Docker | Kubernetes | CI/CD
 </h2>
 
 ## 💡 About Me
 
-- 🎓 Information Technology Student with a strong interest in Cloud & DevOps  
+- 🎓 2026 Computer & Information Sciences (IT) graduate, Mansoura University  
+- 💼 IT Engineer at Chemical Seed, building toward Cloud & DevOps roles  
+- 📍 Based in Mansoura, open to relocating to Cairo  
 - ⚙️ Skilled in Linux, Docker, Kubernetes, and CI/CD pipelines  
 - 📈 Focused on building real-world projects and production-ready systems  
 - 🔍 Constantly learning and exploring modern DevOps tools & practices  
@@ -19,7 +21,7 @@ Cloud & DevOps Engineer | AWS | Docker | Kubernetes | CI/CD
 
 ---
 <p align="center">
-  <a href="https://drive.google.com/file/d/1VK3D46iHMyiIONL_a1MsT_yDuViHLzSd/view?usp=sharing">
+  <a href="https://drive.google.com/file/d/1ggVtPGgkRmijiQto141_aOWbL9u7JgX7/view?usp=sharing">
     <img src="https://img.shields.io/badge/My%20CV-22c55e?style=for-the-badge&logo=googledrive&logoColor=white" />
   </a>
 
